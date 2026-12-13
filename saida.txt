@@ -1,0 +1,82 @@
+Árvore inicial:
+Casa (0 W)
+  Térreo (0 W)
+    Sala (0 W)
+      Lâmpada da sala [desligado]
+      TV da sala [desligado]
+    Cozinha (0 W)
+      Lâmpada da cozinha [desligado]
+  Andar superior (0 W)
+    Quarto (0 W)
+      Lâmpada do quarto [desligado]
+      Ar do quarto [desligado]
+Passo 1: consumo total = 0 W
+Executar: Ligar Sala
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Passo 2: consumo total = 110 W
+Executar: Ligar Lâmpada da cozinha
+Painel: consumo total = 120 W
+Passo 3: consumo total = 120 W
+Executar: Boa noite
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+Alerta: consumo acima de 1000 W!
+Passo 4: consumo total = 1200 W
+Desfazer: Boa noite
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Passo 5: consumo total = 120 W
+Refazer: Boa noite
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Painel: consumo total = 1200 W
+Alerta: consumo acima de 1000 W!
+Passo 6: consumo total = 1200 W
+Executar: Ajustar Ar do quarto para 18 °C
+Passo 7: consumo total = 1200 W
+Desfazer: Ajustar Ar do quarto para 18 °C
+Passo 8: consumo total = 1200 W
+Desfazer: Boa noite
+Painel: consumo total = 0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Passo 9: consumo total = 120 W
+Desfazer: Ligar Lâmpada da cozinha
+Painel: consumo total = 110 W
+Desfazer: Ligar Sala
+Painel: consumo total = 100 W
+Painel: consumo total = 0 W
+Passo 10: consumo total = 0 W
+Não há nada para desfazer.
+Passo 11: consumo total = 0 W
+
+Log de eventos:
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da cozinha: desligado
+Lâmpada da sala: desligado
+TV da sala: desligado
